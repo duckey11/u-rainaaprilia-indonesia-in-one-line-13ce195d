@@ -7,7 +7,7 @@ Stdlib only, no network, deterministic: the same bytes every run.
 import os
 
 ENTRY = (
-    "At 5 a.m. on Mount Bromo the volcano smokes below your boots, "
+    "At 5 a.m. on Mount Bromo the volcano breathes below your boots, "
     "and by 7 the warung lady is already pouring your second kopi "
     "tubruk like you have lived there for years."
 )
